@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "306465366345",
+    "project_id": "yogaapp2025-faf95",
+    "storage_bucket": "yogaapp2025-faf95.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:306465366345:android:f3d326212045b4a8563a98",
+        "android_client_info": {
+          "package_name": "com.example.yogaadmin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCCtT_K75uUAFEEmRCanu9qSeOCo2zDVXQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:306465366345:android:3c5730dabeffd70f563a98",
+        "android_client_info": {
+          "package_name": "com.yogacustomerapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCCtT_K75uUAFEEmRCanu9qSeOCo2zDVXQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
